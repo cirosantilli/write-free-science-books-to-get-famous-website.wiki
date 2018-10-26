@@ -1,0 +1,1 @@
+- 2018-11: self add at: https://blog.codinghorror.com/what-does-stack-overflow-want-to-be-when-it-grows-up/ but more interesting was the recurse.zulipchat.com hits that followed, apparently a private chat from The Recurse Center https://www.recurse.com/
